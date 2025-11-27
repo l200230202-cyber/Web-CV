@@ -1,0 +1,81 @@
+{
+  "profile": {
+    "name": "Mohamad Rafi Ardiansyah",
+    "nim": "L200230202",
+    "program": "Teknik Informatika",
+    "angkatan": "2023",
+    "photo": "pp2.jpg",
+    "title": "Fullstack Web Developer | React & Django Enthusiast",
+    "location": "Sukoharjo, Jawa Tengah",
+    "views": 127,
+    "bio": "Mahasiswa UMS dengan minat pada pengembangan web fullstack.",
+    "portfolioLink": "https://github.com/tif1336"
+  },
+  "skills": [
+    {
+      "id": 1,
+      "name": "ReactJS",
+      "icon": "⚛️",
+      "level": "Advanced",
+      "percentage": 100,
+      "experience": "2 years experience",
+      "badge": "Main"
+    },
+    {
+      "id": 2,
+      "name": "Django REST Framework",
+      "icon": "🎯",
+      "level": "Intermediate",
+      "percentage": 66,
+      "experience": "1 year experience",
+      "badge": "Main"
+    },
+    {
+      "id": 3,
+      "name": "Tailwind CSS",
+      "icon": "💨",
+      "level": "Intermediate",
+      "percentage": 66,
+      "experience": "1.5 years experience",
+      "badge": null
+    }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "position": "Backend Developer (Freelance)",
+      "company": "Freelance Project",
+      "type": "project",
+      "startDate": "Oct 2024",
+      "endDate": "Present",
+      "current": true,
+      "description": "Membangun API backend UMKM menggunakan DRF dan PostgreSQL.",
+      "technologies": ["Django", "DRF", "PostgreSQL"],
+      "icon": "💼"
+    },
+    {
+      "id": 2,
+      "position": "Frontend Developer Intern",
+      "company": "PT Digital Solusi Nusantara",
+      "type": "internship",
+      "startDate": "Jul 2024",
+      "endDate": "Sep 2024",
+      "current": false,
+      "description": "Mengembangkan antarmuka dashboard internal menggunakan React.",
+      "technologies": ["ReactJS", "Tailwind CSS"],
+      "icon": "💼"
+    },
+    {
+      "id": 3,
+      "position": "Head of Web Development Division",
+      "company": "UKM Informatika UMS",
+      "type": "organization",
+      "startDate": "Jan 2023",
+      "endDate": "Dec 2023",
+      "current": false,
+      "description": "Mengkoordinasi tim pengembang web untuk kegiatan UKM.",
+      "technologies": [],
+      "icon": "💼"
+    }
+  ]
+}
